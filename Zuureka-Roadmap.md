@@ -1,4 +1,6 @@
-## Iteration 1
+# Sprint 1
+## Goal
+Swagger Integration
 ### Story 1
 * Add a new tab in the UI details for an application
 * Call it "swagger"
