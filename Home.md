@@ -1,1 +1,12 @@
-Welcome to the zuureka-apigateway wiki!
+## Purpose
+To create a unified, lightweight API gateway that combines the best of following Spring Cloud components
+* SpringCloud Zuul
+* SpringCloud Eureka
+* SpringBoot Admin
+
+***
+## Need
+More often than not, Zuul and Eureka are each deployed as separate components. Given the inherently complex deployment architecture of Microservices and the synergies in between these 2 projects, it made sense to us to combine and launch them together as a single springboot application packaged as a JAR.
+Also, the Eureka UI is very bare bones. The SpringBoot Admin APP team has done a great job of creating a powerful intuitive UI for springboot applications. Once again, we felt that the true power of these 3 core infrastructure services in a SpringBoot ecosystem can only be truly leveraged if they work together as single unified product. We also plan on making changes to the UI by introducing
+* Integration with Swagger
+* Metrics and other time series data to be represented as Graphs
