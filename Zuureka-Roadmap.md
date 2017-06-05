@@ -1,7 +1,7 @@
 ## Iteration 1
 ### Story 1
-Add a new tab in the UI details for an application
-Call it "swagger"
+* Add a new tab in the UI details for an application
+* Call it "swagger"
 ### Story 2
 It should be enabled by the presence of "swagger" keyword in the spring.boot.admin.routes.endpoints property in your yml config file
 ### Story 3
