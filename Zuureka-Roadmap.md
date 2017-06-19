@@ -12,4 +12,7 @@ Integrate into the admin UI a complete swagger page endpoint that is exposed by 
 ***
 # Sprint 2
 ## Goal
-Support CRUD operations for adding documentation related to non-eureka based services
+Support CRUD operations for adding documentation related to non-eureka based services. 
+* The information can be persisted in a single table as a JSON {serviceName, serviceDescription, serviceType, serviceContactTeam, serviceDetailedDocs}
+* The DB where this table will be created will be an embedded file based KahaDB instance
+* The persisted files for this DB can be stored on a shared drive and the location can be read from the yml file
