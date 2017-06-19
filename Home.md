@@ -2,7 +2,6 @@
 To create a unified, lightweight API gateway that combines the best of following Spring Cloud components
 * [SpringCloud Eureka](http://cloud.spring.io/spring-cloud-static/spring-cloud.html#spring-cloud-eureka-server)
 * [SpringCloud Zuul](http://cloud.spring.io/spring-cloud-static/spring-cloud.html#_router_and_filter_zuul)
-* [SpringBoot Admin](https://github.com/codecentric/spring-boot-admin)
 
 ***
 ## Need
