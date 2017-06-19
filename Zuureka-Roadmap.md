@@ -10,4 +10,6 @@ It should be enabled by the presence of "swagger" keyword in the spring.boot.adm
 Integrate into the admin UI a complete swagger page endpoint that is exposed by an API
 
 ***
-
+# Sprint 2
+## Goal
+Support CRUD operations for adding documentation related to non-eureka based services
